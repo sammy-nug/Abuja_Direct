@@ -1,120 +1,209 @@
-# React + Vite + shadcn/ui Starter Template
+# AbujaDirect: Civic-Tech Platform for Gwarinpa, Abuja
 
-A modern React starter template built with Vite, TypeScript, Tailwind CSS, and shadcn/ui components.
+AbujaDirect is a civic-tech platform that helps residents of **Gwarinpa, Abuja** report community issues, access government service information, and track the progress of reported problems. The goal is to improve transparency, accountability, and communication between citizens and government agencies.
 
-## 🚀 Features
+---
 
-- ⚡️ **Vite** - Fast build tool and development server
-- ⚛️ **React 18** - Latest React with hooks support
-- 🎯 **TypeScript** - Type safety and better developer experience
-- 🎨 **Tailwind CSS** - Utility-first CSS framework
-- 🧩 **shadcn/ui** - Beautifully designed components built with Radix UI
-- 📦 **Path Mapping** - Clean imports with `@/` prefix
+## 📖 Executive Summary
 
-## 📦 Included shadcn/ui Components
+AbujaDirect enables residents to:
 
-- Button
-- Card
-- Input
-- Label
-- Badge
-- Dialog
-- And more...
+- Report infrastructure issues (roads, waste, water, drainage, etc.)
+- Find government offices and service requirements
+- Track report status
+- View community issues on an interactive map
+- Promote accountability through a public dashboard
 
-## 🛠️ Getting Started
+---
 
-1. **Install dependencies**
+## 🎯 Problem
 
-   ```bash
-   npm install
-   ```
+Residents in Gwarinpa often face:
 
-2. **Start development server**
+- Poor road and waste management
+- Limited information about government services
+- Slow or unresponsive complaint channels
+- No visibility into the progress of reported issues
 
-   ```bash
-   npm run dev
-   ```
+These challenges reduce trust in public services and negatively affect daily life.
 
-3. **Build for production**
+---
 
-   ```bash
-   npm run build
-   ```
+## 💡 Solution
 
-4. **Preview production build**
-   ```bash
-   npm run preview
-   ```
+**Platform:** AbujaDirect
 
-## 📁 Project Structure
+**Mission:** Empower Abuja residents to report, track, and monitor public service delivery.
 
-```
+**Target Users**
+
+- Residents
+- Business owners
+- AMAC/FCTA officials
+
+**Key Benefits**
+
+- Easy issue reporting
+- Government service directory
+- Real-time report tracking
+- Community transparency
+
+---
+
+# ✨ Features
+
+- 📍 Issue reporting with location and category
+- 🗺️ Interactive map using Leaflet
+- 🏢 Government service directory
+- 📊 Status tracking (Submitted → Under Review → In Progress → Resolved)
+- 👍 Community upvoting
+- 📈 Public transparency dashboard
+
+---
+
+# 👤 User Flow
+
+1. Submit a report with location and description.
+2. Report appears publicly as **Submitted**.
+3. Status updates automatically for the demo.
+4. User receives notification when resolved.
+
+---
+
+# 🏗 Tech Stack
+
+| Technology | Purpose |
+|------------|----------|
+| React 18 + Vite | Frontend |
+| TypeScript | Type Safety |
+| Tailwind CSS | Styling |
+| shadcn/ui | UI Components |
+| React Leaflet | Interactive Maps |
+| Lucide React | Icons |
+| localStorage | Data Persistence |
+
+> **Note:** This project uses `localStorage` instead of a backend database for demo purposes.
+
+---
+
+# 🗂 Data Model
+
+### Reports
+
+- id
+- category
+- description
+- latitude
+- longitude
+- status
+- upvotes
+- createdAt
+
+### Agencies
+
+- id
+- name
+- description
+- contact
+- requirements
+
+---
+
+# 🎨 UI/UX
+
+- Mobile-first design
+- Responsive layout
+- English & Nigerian Pidgin support
+- High-contrast accessibility
+- Optimized for low-bandwidth connections
+
+---
+
+# 🚀 Development Roadmap
+
+### Phase 1
+
+- Project setup
+- Mock data
+- Data models
+
+### Phase 2
+
+- Reporting form
+- Service directory
+- Navigation
+
+### Phase 3
+
+- Interactive map
+- Dashboard
+- Upvotes
+- localStorage persistence
+
+### Phase 4
+
+- Mobile optimization
+- Toast notifications
+- UI polish
+
+---
+
+# 📁 Project Structure
+
+```text
 src/
 ├── components/
-│   └── ui/              # shadcn/ui components
+├── data/
+├── hooks/
+├── pages/
 ├── lib/
-│   └── utils.ts         # Utility functions
-├── App.tsx              # Main application component
-├── index.css            # Global styles with Tailwind
-└── main.tsx             # Application entry point
+├── App.tsx
+├── main.tsx
+└── index.css
 ```
-
-## 🎨 Customization
-
-### Adding New shadcn/ui Components
-
-This template is pre-configured with shadcn/ui. You can add more components by creating them in the `src/components/ui/` directory.
-
-### Tailwind Configuration
-
-The Tailwind configuration is set up with shadcn/ui color variables. You can customize colors and other design tokens in:
-
-- `tailwind.config.js` - Tailwind configuration
-- `src/index.css` - CSS custom properties for themes
-
-### TypeScript Configuration
-
-Path mapping is configured for clean imports:
-
-```typescript
-import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
-```
-
-## 🌗 Dark Mode
-
-The template includes dark mode support through Tailwind's `dark:` classes and CSS custom properties.
-
-## 📚 Learn More
-
-- [Vite Documentation](https://vitejs.dev/)
-- [React Documentation](https://react.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [shadcn/ui](https://ui.shadcn.com/)
-- [Radix UI](https://www.radix-ui.com/)
-
-## 🤝 Contributing
-
-Feel free to submit issues and enhancement requests!
-
-**⚡ Powered by [Dala](https://dala.gebeya.com)** - The AI-powered web development platform that helps you build full-stack applications faster.
 
 ---
 
-## 🤖 What is Dala?
+# ⚙️ Getting Started
 
-**[Gebeya Dala](https://dala.gebeya.com)** is an intelligent web development platform that accelerates your React development workflow. Build, preview, and deploy web applications, and instant development environments.
+Install dependencies:
 
-🔗 **Try Dala:** [dala.gebeya.com](https://dala.gebeya.com)
+```bash
+npm install
+```
 
-### Why Use Dala?
+Run the development server:
 
-- **AI-Powered Development** - Get intelligent code suggestions and automated component generation
-- **Instant Preview** - See your changes live in real-time sandbox environments
-- **Zero Setup** - No local environment configuration needed
-- **Collaborative** - Build and share projects with your team
-- **Deployment Ready** - One-click deployment to production
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
 
 ---
 
-Built with ❤️ by the Dala team to help developers build faster and smarter.
+# 🔮 Future Enhancements
+
+- Backend integration
+- User authentication
+- Push notifications
+- SMS alerts
+- Admin dashboard
+- Analytics
+- Offline reporting
+
+---
+
+## ❤️ AbujaDirect
+
+**Connecting Citizens. Improving Communities. Building a Better Abuja.**
